@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>3D printers: instructions</title>
+<link rel="stylesheet" href="../sheet.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 34 18" aria-hidden="true"><path d="M1.5 1.5h31v15H17.5m-6 0h-10z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 1.5v9m15-9v9" stroke="currentColor" stroke-width="3.4"/><path d="M14.5 2.5h4v4h-4z" fill="#ffc61a" stroke="currentColor" stroke-width="1.2"/></svg>ME Makerspace</div>
+  <div class="pill">Instructions</div>
+</header>
+
+<h1>3D printers</h1>
+<p class="sub">Bambu Lab H2D Pro</p>
+
+<div class="photos">
+  <figure style="flex: 1.45"><img src="../../../assets/img/printers-1600.webp" alt=""><figcaption>The four printers</figcaption></figure>
+  <figure style="flex: 1"><img src="../../../assets/img/fab-wall-1600.webp" alt=""><figcaption>Printers, PC and CNC router</figcaption></figure>
+</div>
+
+<table class="facts">
+  <tr><th>Process</th><td>FDM (Fused Deposition Modeling): melted filament laid down layer by layer, with two nozzles</td></tr>
+  <tr><th>Build volume</th><td>325 × 320 × 325 mm with one nozzle, 300 × 320 × 325 mm with both</td></tr>
+  <tr><th>Filament</th><td>1.75 mm. An AMS 2 Pro (four slots) and a heated AMS HT (one slot): up to five different materials in total</td></tr>
+  <tr><th>Temperatures</th><td>Nozzle up to 350 °C, bed up to 120 °C, chamber up to 65 °C</td></tr>
+  <tr><th>Build plate</th><td>Textured PEI on a flexible steel sheet</td></tr>
+  <tr><th>Software</th><td>Bambu Studio</td></tr>
+</table>
+
+<h2>1. Choose a printer</h2>
+<ol class="steps">
+  <li>Look inside. The plate must be empty, clean and sitting flat against its stops.</li>
+  <li>Check the filament in the AMS: right material, right colour, enough left for your print.</li>
+  <li>If there is not enough filament, or you need a material that is not loaded, tell the makerspace engineer.</li>
+  <li>Close the door and the top.</li>
+</ol>
+
+<h2>2. Prepare the file</h2>
+<ol class="steps">
+  <li>Export your part from CAD as STEP, 3MF or STL.</li>
+  <li>Open it in Bambu Studio and select the printer you chose.</li>
+  <li>Sync with the AMS, so Bambu Studio shows the filaments actually loaded in that printer. Choose your material from those.</li>
+  <li>Place the part, or parts, on the plate as the print requires. Pay attention to orientation: it decides strength, surface finish and how much support is needed. Add supports only where an overhang needs them.</li>
+  <li>Slice, then read the time and filament estimate before you send anything.</li>
+</ol>
+
+<h2>3. Print</h2>
+<ol class="steps">
+  <li>Fill in the print order form as instructed: your personal details, the budget, and the cost in time and material.</li>
+  <li>Send the print of the whole plate from Bambu Studio to the printer.</li>
+  <li>Stay for the first few layers. If the plastic is not sticking, or drags behind the nozzle, stop the print.</li>
+  <li>After that you can leave it. Check progress on the touchscreen.</li>
+</ol>
+
+<h2>4. Take the part off</h2>
+<ol class="steps">
+  <li>Wait until the screen shows the bed has cooled.</li>
+  <li>Open the door, lift the plate out and flex it. The part pops off. There is no need for a scraper.</li>
+  <li>Put the plate back against its stops and close the door.</li>
+  <li>Remove supports with cutters, away from your body. Bin the supports and the purged filament.</li>
+</ol>
+
+<div class="block">
+<h2>Which material</h2>
+<table class="grid">
+  <thead><tr><th style="width:15%">Material</th><th style="width:38%">Good for</th><th>Note</th></tr></thead>
+  <tbody>
+    <tr><th>PLA</th><td>Prototypes, fixtures, most parts</td><td>Easiest to print. Softens at higher temperatures (around 60 °C) and is sensitive to UV light</td></tr>
+    <tr><th>PETG</th><td>Tougher parts, some heat and moisture</td><td>A little stringier than PLA</td></tr>
+    <tr><th>TPU</th><td>Flexible parts: gaskets, feet, grips</td><td>Loaded only in the AMS HT, which feeds the left nozzle. Prints slowly</td></tr>
+    <tr><th>HIPS</th><td>Soluble supports, mechanical parts</td><td>Light and rigid, easy to sand and paint. Dissolves in limonene, so supports printed in it can be dissolved away. Ask Nitai before you use it</td></tr>
+    <tr><th>ABS, ASA</th><td>Heat-resistant parts</td><td><span class="ban">Not to be printed in the makerspace</span></td></tr>
+  </tbody>
+</table>
+<p class="after"><strong>In any case, use only filament supplied by the makerspace. Never load material from outside.</strong></p>
+</div>
+
+<div class="block">
+<h2>If it goes wrong</h2>
+<table class="grid">
+  <thead><tr><th style="width:24%">Problem</th><th>Try</th></tr></thead>
+  <tbody>
+    <tr><th>First layer won’t stick</th><td>Clean the plate. Check that the plate type in the slicer matches the plate in the printer</td></tr>
+    <tr><th>Corners lift</th><td>Add a brim. For large flat parts, ask about a warmer chamber</td></tr>
+    <tr><th>Strings and blobs</th><td>The filament may be damp. Ask for dry filament</td></tr>
+    <tr><th>AMS or filament error</th><td>Follow the message on the screen. The filament may already have absorbed moisture and be unusable. If the error repeats, stop and ask Nitai</td></tr>
+  </tbody>
+</table>
+</div>
+
+</body>
+</html>
