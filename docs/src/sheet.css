@@ -1,0 +1,89 @@
+/* Shared style for the safety sheets and instructions in docs/.
+   Rendered to A4 PDF by build.py (Chromium). The footer is added by build.py. */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../../assets/fonts/archivo-var.woff2") format("woff2");
+  font-weight: 100 900; font-stretch: 62% 125%;
+}
+@font-face {
+  font-family: "Heebo";
+  src: url("../../assets/fonts/heebo-hebrew-var.woff2") format("woff2");
+  font-weight: 100 900;
+  unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+
+@page { size: A4; margin: 14mm 15mm 20mm; }
+
+:root {
+  --ink: #141a1c;
+  --ink-2: #47545a;
+  --rule: #b9c5c6;
+  --head: #dfe5e4;
+  --yellow: #ffc61a;
+  --red: #c8102e;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0;
+  font-family: "Archivo", "Heebo", Arial, sans-serif;
+  font-size: 9.6pt;
+  line-height: 1.5;
+  color: var(--ink);
+}
+:lang(he) body, body:lang(he) { font-family: "Heebo", "Archivo", Arial, sans-serif; }
+
+/* header */
+.top {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 3mm 0 3.2mm; border-bottom: .9pt solid var(--ink); margin-bottom: 4mm;
+}
+.brand { display: flex; align-items: center; gap: 3mm; font-weight: 700; font-stretch: 118%; font-size: 11.5pt; }
+.brand svg { width: 9mm; height: 4.8mm; }
+.pill {
+  background: var(--ink); color: #fff; border-radius: 99px;
+  padding: 1.1mm 3.6mm; font-weight: 700; font-size: 8.6pt;
+}
+
+h1 {
+  font-family: "Archivo", "Heebo", sans-serif;
+  font-weight: 800; font-stretch: 118%; font-size: 27pt; line-height: 1.05;
+  margin: 0 0 1.5mm; letter-spacing: -.01em;
+}
+:lang(he) h1 { font-family: "Heebo", "Archivo", sans-serif; font-weight: 800; }
+.sub { font-size: 13pt; color: var(--ink-2); margin: 0 0 4.5mm; }
+
+/* photos */
+.photos { display: flex; gap: 2.2mm; margin-bottom: 5mm; }
+.photos figure { margin: 0; }
+.photos img { display: block; width: 100%; height: 49mm; object-fit: cover; border-radius: 2.2mm; }
+.photos figcaption { font-size: 7.2pt; color: var(--ink-2); font-stretch: 90%; margin-top: 1.2mm; }
+
+/* key facts */
+.facts { width: 100%; border-collapse: collapse; margin-bottom: 4mm; font-size: 10.2pt; }
+.facts th, .facts td { text-align: start; vertical-align: top; padding: 1.6mm 0; border-bottom: .6pt solid var(--rule); }
+.facts tr:last-child th, .facts tr:last-child td { border-bottom: .6pt solid var(--rule); }
+.facts th { font-weight: 400; color: var(--ink-2); width: 27%; }
+
+/* steps */
+h2 {
+  font-weight: 700; font-stretch: 118%; font-size: 13pt;
+  margin: 4mm 0 1.4mm; break-after: avoid;
+}
+:lang(he) h2 { font-stretch: 100%; }
+ol.steps { margin: 0; padding-inline-start: 6.2mm; }
+ol.steps li { margin: .35mm 0; padding-inline-start: .6mm; break-inside: avoid; }
+ol.steps li::marker { font-weight: 700; }
+.note { color: var(--ink-2); }
+
+/* tables */
+table.grid { width: 100%; border-collapse: collapse; break-inside: avoid; }
+table.grid th, table.grid td { text-align: start; vertical-align: top; padding: 1.7mm 2mm; border-bottom: .6pt solid var(--rule); }
+table.grid thead th { background: var(--head); font-weight: 700; border-bottom: 0; }
+table.grid tbody th { font-weight: 700; }
+.block { break-inside: avoid; }
+p.after { margin: 2mm 0 0; }
+strong { font-weight: 700; }
+.ban { color: var(--red); font-weight: 700; }
