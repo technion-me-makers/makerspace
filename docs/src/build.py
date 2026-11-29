@@ -3,10 +3,14 @@
     python3 docs/src/build.py                      # every source file
     python3 docs/src/build.py 3d-printers-instructions   # one sheet, both languages
 
-Needs Python Playwright with Chromium (pip install playwright; playwright install chromium).
+Needs Python Playwright with Chromium and Pillow
+(pip install playwright pillow; playwright install chromium).
 """
+import io
 import sys
 from pathlib import Path
+from urllib.parse import unquote, urlparse
+from PIL import Image
 from playwright.sync_api import sync_playwright
 
 SRC = Path(__file__).resolve().parent
@@ -35,6 +39,16 @@ def footer(lang):
     )
 
 
+def as_jpeg(route):
+    """Chromium stores WebP photos losslessly in a PDF, which makes it huge.
+    Hand it a JPEG of each photo instead, which it embeds as is."""
+    im = Image.open(unquote(urlparse(route.request.url).path)).convert("RGB")
+    im.thumbnail((1300, 1300))
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=85)
+    route.fulfill(body=buf.getvalue(), content_type="image/jpeg")
+
+
 def main(names):
     jobs = []
     for lang in ("en", "he"):
@@ -48,6 +62,7 @@ def main(names):
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page()
+        page.route("**/*.webp", as_jpeg)
         for lang, html, out in jobs:
             page.goto(html.as_uri())
             page.wait_for_load_state("networkidle")
