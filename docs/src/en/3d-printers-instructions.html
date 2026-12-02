@@ -17,11 +17,11 @@
 
 <div class="photos">
   <figure style="flex: 1.45"><img src="../../../assets/img/printers-1600.webp" alt=""><figcaption>The four printers</figcaption></figure>
-  <figure style="flex: 1"><img src="../../../assets/img/fab-wall-1600.webp" alt=""><figcaption>Printers, PC and CNC router</figcaption></figure>
+  <figure style="flex: 1"><img src="../../../assets/img/fab-wall-1600.webp" alt=""><figcaption>Printers and PC</figcaption></figure>
 </div>
 
 <table class="facts">
-  <tr><th>Process</th><td>FDM (Fused Deposition Modeling): melted filament laid down layer by layer, with two nozzles</td></tr>
+  <tr><th>Process</th><td>FDM (Fused Deposition Modeling):<br>melted filament laid down layer by layer, with two nozzles</td></tr>
   <tr><th>Build volume</th><td>325 × 320 × 325 mm with one nozzle, 300 × 320 × 325 mm with both</td></tr>
   <tr><th>Filament</th><td>1.75 mm. An AMS 2 Pro (four slots) and a heated AMS HT (one slot): up to five different materials in total</td></tr>
   <tr><th>Temperatures</th><td>Nozzle up to 350 °C, bed up to 120 °C, chamber up to 65 °C</td></tr>
@@ -39,14 +39,14 @@
 
 <h2>2. Prepare the file</h2>
 <ol class="steps">
-  <li>Export your part from CAD as STEP, 3MF or STL.</li>
+  <li>Export your part from CAD as STEP, 3MF or STL (STL preferred).</li>
   <li>Open it in Bambu Studio and select the printer you chose.</li>
   <li>Sync with the AMS, so Bambu Studio shows the filaments actually loaded in that printer. Choose your material from those.</li>
   <li>Place the part, or parts, on the plate as the print requires. Pay attention to orientation: it decides strength, surface finish and how much support is needed. Add supports only where an overhang needs them.</li>
   <li>Slice, then read the time and filament estimate before you send anything.</li>
 </ol>
 
-<h2>3. Print</h2>
+<h2 class="page-break">3. Print</h2>
 <ol class="steps">
   <li>Fill in the print order form as instructed: your personal details, the budget, and the cost in time and material.</li>
   <li>Send the print of the whole plate from Bambu Studio to the printer.</li>
@@ -69,8 +69,8 @@
   <tbody>
     <tr><th>PLA</th><td>Prototypes, fixtures, most parts</td><td>Easiest to print. Softens at higher temperatures (around 60 °C) and is sensitive to UV light</td></tr>
     <tr><th>PETG</th><td>Tougher parts, some heat and moisture</td><td>A little stringier than PLA</td></tr>
-    <tr><th>TPU</th><td>Flexible parts: gaskets, feet, grips</td><td>Loaded only in the AMS HT, which feeds the left nozzle. Prints slowly</td></tr>
-    <tr><th>HIPS</th><td>Soluble supports, mechanical parts</td><td>Light and rigid, easy to sand and paint. Dissolves in limonene, so supports printed in it can be dissolved away. Ask Nitai before you use it</td></tr>
+    <tr><th>TPU</th><td>Flexible parts: gaskets, feet, grips</td><td>Loaded only in the AMS HT, which feeds the left nozzle. Make sure you use the matching print settings</td></tr>
+    <tr><th>HIPS</th><td>Soluble supports, mechanical parts</td><td>Light and rigid, easy to sand and paint. Dissolves in limonene, so supports printed in it can be dissolved away. Ask the makerspace engineer before you use it</td></tr>
     <tr><th>ABS, ASA</th><td>Heat-resistant parts</td><td><span class="ban">Not to be printed in the makerspace</span></td></tr>
   </tbody>
 </table>
@@ -83,9 +83,9 @@
   <thead><tr><th style="width:24%">Problem</th><th>Try</th></tr></thead>
   <tbody>
     <tr><th>First layer won’t stick</th><td>Clean the plate. Check that the plate type in the slicer matches the plate in the printer</td></tr>
-    <tr><th>Corners lift</th><td>Add a brim. For large flat parts, ask about a warmer chamber</td></tr>
+    <tr><th>Corners lift</th><td>Add a brim</td></tr>
     <tr><th>Strings and blobs</th><td>The filament may be damp. Ask for dry filament</td></tr>
-    <tr><th>AMS or filament error</th><td>Follow the message on the screen. The filament may already have absorbed moisture and be unusable. If the error repeats, stop and ask Nitai</td></tr>
+    <tr><th>AMS or filament error</th><td>Follow the message on the screen. The filament may already have absorbed moisture and be unusable. If the error repeats, stop and ask the makerspace engineer</td></tr>
   </tbody>
 </table>
 </div>
