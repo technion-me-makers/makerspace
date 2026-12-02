@@ -9,5 +9,5 @@ To build on your own computer instead: `python3 docs/src/build.py <name>` (needs
 
 The draft number and date in the footer are set at the top of `build.py`.
 
-Sheets that have a source so far: `3d-printers-instructions` (draft 0.2). The other PDFs are still the
+Sheets that have a source so far: `3d-printers-instructions`, `3d-printers-safety` (draft 0.2). The other PDFs are still the
 original draft 0.1 files; a source is added for each one when it is first edited.
