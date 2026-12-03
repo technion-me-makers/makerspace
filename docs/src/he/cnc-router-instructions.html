@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>כרסומת CNC: הוראות הפעלה</title>
+<link rel="stylesheet" href="../sheet.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand" dir="ltr"><svg viewBox="0 0 34 18" aria-hidden="true"><path d="M1.5 1.5h31v15H17.5m-6 0h-10z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 1.5v9m15-9v9" stroke="currentColor" stroke-width="3.4"/><path d="M14.5 2.5h4v4h-4z" fill="#ffc61a" stroke="currentColor" stroke-width="1.2"/></svg>ME Makerspace</div>
+  <div class="pill">הוראות הפעלה</div>
+</header>
+
+<h1>כרסומת CNC</h1>
+<p class="sub"><bdi>Tormach xsTECH Pro</bdi></p>
+
+<div class="photos">
+  <figure style="flex: 1.45"><img src="../img/cnc-router-instructions-1.jpg" alt=""><figcaption>הכרסומת</figcaption></figure>
+  <figure style="flex: 1"><img src="../img/cnc-router-instructions-2.jpg" alt=""><figcaption></figcaption></figure>
+</div>
+
+<table class="facts">
+  <tr><th>המכונה</th><td>כרסומת CNC שולחנית בתוך תא סגור, עם מסילות ליניאריות וברגי כדוריות</td></tr>
+  <tr><th>ציר</th><td>עד 20,000 סל״ד</td></tr>
+  <tr><th>כלים</th><td>מחליף כלים אוטומטי עם ארבע עמדות</td></tr>
+  <tr><th>חומרים</th><td>עץ, פלסטיק ואלומיניום</td></tr>
+  <tr><th>בקרה</th><td><bdi>PathPilot</bdi>, כולל אפשרות למדידה עם פרוב (Probing)</td></tr>
+</table>
+
+<p class="callout">אין להפעיל את המכונה ללא מהנדס אחראי.</p>
+
+<h2>1. מתכננים את העיבוד</h2>
+
+<ol class="steps">
+  <li>הכינו את תוכנית העיבוד (CAM) בתוכנת ה־CAD שלכם, והפיקו <bdi>G-code</bdi> עם <bdi>Post Processor</bdi> שמתאים ל־PathPilot.</li>
+  <li>תכננו רק עם כלים שקיימים בסדנא. יש לברר מהם הכלים הזמינים.</li>
+  <li>התחילו עם מהירויות הזנה ועומקי חיתוך שמרניים. מכונה קטנה עובדת טוב יותר בחיתוכים עדינים.</li>
+  <li>הריצו סימולציה, וודאו שהכלי לא עובר בשום שלב דרך מהדק.</li>
+</ol>
+
+<h2>2. מכינים את המכונה</h2>
+
+<ol class="steps">
+  <li>הדליקו את המכונה, שחררו את לחצן החירום אם הוא לחוץ, ובצעו Reference לכל הצירים.</li>
+  <li>הדקו את חומר הגלם לשולחן (שולחן עם חריצי T). מקמו את המהדקים מחוץ למסלול הכלי.</li>
+  <li>הרכיבו את הכלים במחזיקים ומדדו את האורך של כל כלי במודד הכלים.</li>
+  <li>קבעו את נקודת האפס של החלק ב־X, ב־Y וב־Z, באותה נקודה שהגדרתם ב־CAM.</li>
+</ol>
+
+<h2>3. מריצים</h2>
+
+<ol class="steps">
+  <li>טענו את התוכנית והשוו את התצוגה שעל המסך לסימולציה שראיתם ב־CAM.</li>
+  <li>סגרו את הדלת.</li>
+  <li>הורידו את ה־<bdi>Feed Override</bdi>, הפעילו את התוכנית ועקבו אחרי הירידה הראשונה של הכלי אל החומר. היו מוכנים לעצור.</li>
+  <li>אם החיתוך הראשון נראה ונשמע תקין, החזירו את ה־<bdi>Feed Override</bdi> ל־100%.</li>
+  <li>הישארו ליד המכונה עד שהתוכנית מסתיימת.</li>
+</ol>
+
+<h2 class="page-break">4. מסיימים</h2>
+
+<ol class="steps">
+  <li>חכו שהציר ייעצר, ורק אז פתחו את הדלת.</li>
+  <li>הוציאו את החלק והסירו גרדים וקצוות חדים בפצירה או בכלי להסרת גרדים.</li>
+  <li>שאבו את השבבים מהשולחן ומתא המכונה.</li>
+  <li>החזירו כלים ומהדקים למקומם. דווחו על כל כלי שנשחק או נשבר.</li>
+</ol>
+
+<div class="block">
+<h2>אם משהו משתבש</h2>
+<table class="grid">
+  <thead><tr><th style="width:32%">הבעיה</th><th>הסיבה האפשרית</th></tr></thead>
+  <tbody>
+    <tr><th>כלי נשבר</th><td>הזנה מהירה מדי, חיתוך עמוק מדי, או שבבים שנדחסו בתוך החריץ</td></tr>
+    <tr><th>פלסטיק נמס ונדבק לכלי</th><td>הציר מסתובב מהר מדי ביחס להזנה. הגדילו את ההזנה או הורידו את מהירות הציר</td></tr>
+    <tr><th>פני שטח גסים או רעידות</th><td>החלק לא מהודק מספיק חזק, או שהכלי בולט יותר מדי מהמחזיק</td></tr>
+    <tr><th>המידות של החלק לא נכונות</th><td>נקודת האפס או אורך הכלי לא הוגדרו נכון. מדדו שוב</td></tr>
+  </tbody>
+</table>
+</div>
+
+</body>
+</html>
