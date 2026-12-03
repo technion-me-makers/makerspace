@@ -13,7 +13,7 @@
   unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
 }
 
-@page { size: A4; margin: 14mm 15mm 20mm; }
+@page { size: A4; margin: 11mm 15mm 18mm; }
 
 :root {
   --ink: #141a1c;
@@ -49,7 +49,7 @@ body {
 
 h1 {
   font-family: "Archivo", "Heebo", sans-serif;
-  font-weight: 800; font-stretch: 118%; font-size: 27pt; line-height: 1.05;
+  font-weight: 800; font-stretch: 118%; font-size: 25pt; line-height: 1.05;
   margin: 0 0 1.5mm; letter-spacing: -.01em;
 }
 :lang(he) h1 { font-family: "Heebo", "Archivo", sans-serif; font-weight: 800; }
@@ -95,13 +95,33 @@ strong { font-weight: 700; }
   border-radius: 99px; padding: 1.4mm 4mm; font-size: 10.2pt; margin: 0 0 1mm;
 }
 ul.dots { margin: 0; padding-inline-start: 6mm; }
-ul.dots li { margin: .5mm 0; break-inside: avoid; }
-.boxes { display: flex; gap: 3mm; margin: 5mm 0 3.5mm; break-inside: avoid; }
-.box { flex: 1; border-radius: 2.5mm; padding: 3mm 4mm 4mm; font-size: 10.2pt; }
-.box h3 { margin: 0 0 1.2mm; font-size: 12pt; font-weight: 700; font-stretch: 118%; }
+ul.dots li { margin: .3mm 0; break-inside: avoid; }
+.boxes { display: flex; gap: 3mm; margin: 4mm 0 3mm; break-inside: avoid; }
+.box { flex: 1; border-radius: 2.5mm; padding: 2.6mm 4mm 3.2mm; font-size: 9.5pt; line-height: 1.45; }
+.box h3 { margin: 0 0 1mm; font-size: 11pt; font-weight: 700; font-stretch: 118%; }
 :lang(he) .box h3 { font-stretch: 100%; }
 .always { background: #e3eee3; } .always h3 { color: #1e6b2e; }
 .never { background: #f7e1de; } .never h3 { color: #b0201e; }
 .wrong { background: #f7e1de; border-inline-start: 1.4mm solid #c62828; flex: none; break-inside: avoid; }
 .wrong h3 { color: #b0201e; }
 .page-break { break-before: page; }
+.pill.rules { background: #b9c5c6; color: var(--ink); }
+.tags { display: flex; flex-wrap: wrap; gap: 2mm; margin: 0 0 3mm; }
+.tag { color: #fff; font-weight: 700; border-radius: 99px; padding: 1.2mm 3.6mm; font-size: 9pt; }
+.tag.blue { background: #2a56b4; } .tag.red { background: #c8312b; }
+.callout {
+  background: #fdf1c7; border-inline-start: 1.2mm solid var(--yellow); border-radius: 2mm;
+  padding: 2.6mm 4mm; font-weight: 700; margin: 3mm 0 3.5mm; break-inside: avoid;
+}
+ul.notes { margin: 2mm 0 0; padding-inline-start: 6mm; font-size: 9pt; color: var(--ink-2); }
+
+/* sheets that must fit on one page fewer: smaller photos, tighter spacing */
+.compact .photos img { height: 38mm; }
+.compact .photos { margin-bottom: 3.5mm; }
+.compact h2 { margin: 3mm 0 1mm; }
+.compact ol.steps li, .compact ul.dots li { margin: 0; }
+.compact .boxes { margin: 3mm 0 2.5mm; }
+.compact table.grid th, .compact table.grid td { padding: 1.2mm 2mm; }
+.compact .facts { font-size: 9.6pt; margin-bottom: 3mm; }
+.compact .facts th, .compact .facts td { padding: 1.1mm 0; }
+.compact p { margin: 0 0 2mm; }
