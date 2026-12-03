@@ -9,5 +9,6 @@ To build on your own computer instead: `python3 docs/src/build.py <name>` (needs
 
 The draft number and date in the footer are set at the top of `build.py`.
 
-Sheets that have a source so far: `3d-printers-instructions`, `3d-printers-safety` (draft 0.2). The other PDFs are still the
-original draft 0.1 files; a source is added for each one when it is first edited.
+Every sheet has a source except `bench-drill-instructions`, which is still the original draft 0.1 PDF.
+Photos: the 3D printer sheets use the site photos in `assets/img/`; the others use `img/<name>-<n>.jpg`,
+which `extract_photos.py` copied out of the original PDFs. Add `class="compact"` to `<body>` to squeeze a sheet.
