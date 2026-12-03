@@ -23,14 +23,16 @@ jobs:
           python-version: "3.12"
       - name: Install Playwright
         run: |
-          pip install playwright pillow
+          pip install playwright pillow pymupdf
           python -m playwright install --with-deps chromium
+      - name: Copy photos out of the original PDFs
+        run: python docs/src/extract_photos.py
       - name: Build
         run: python docs/src/build.py
       - name: Commit the PDFs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/*.pdf docs/he/*.pdf
+          git add docs/*.pdf docs/he/*.pdf docs/src/img
           git diff --cached --quiet || git commit -m "Rebuild PDFs from docs/src"
           git push
