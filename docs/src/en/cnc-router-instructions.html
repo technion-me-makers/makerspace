@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>CNC router: instructions</title>
+<link rel="stylesheet" href="../sheet.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 34 18" aria-hidden="true"><path d="M1.5 1.5h31v15H17.5m-6 0h-10z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 1.5v9m15-9v9" stroke="currentColor" stroke-width="3.4"/><path d="M14.5 2.5h4v4h-4z" fill="#ffc61a" stroke="currentColor" stroke-width="1.2"/></svg>ME Makerspace</div>
+  <div class="pill">Instructions</div>
+</header>
+
+<h1>CNC router</h1>
+<p class="sub">Tormach xsTECH Pro</p>
+
+<div class="photos">
+  <figure style="flex: 1.45"><img src="../img/cnc-router-instructions-1.jpg" alt=""><figcaption>The router</figcaption></figure>
+  <figure style="flex: 1"><img src="../img/cnc-router-instructions-2.jpg" alt=""><figcaption></figcaption></figure>
+</div>
+
+<table class="facts">
+  <tr><th>Machine</th><td>Enclosed desktop CNC router with linear guides and ball screws</td></tr>
+  <tr><th>Spindle</th><td>Up to 20,000 rpm</td></tr>
+  <tr><th>Tools</th><td>Four-station automatic tool changer</td></tr>
+  <tr><th>Materials</th><td>Wood, plastics and aluminium</td></tr>
+  <tr><th>Control</th><td>PathPilot. Probing is supported</td></tr>
+</table>
+
+<p class="callout">Never run the machine without the engineer in charge.</p>
+
+<h2>1. Program the part</h2>
+
+<ol class="steps">
+  <li>Do the CAM in your CAD package and post-process for PathPilot.</li>
+  <li>Use the cutters the workshop actually has. Find out which tools are available.</li>
+  <li>Start with conservative feeds and depths of cut. Small machines reward light cuts.</li>
+  <li>Simulate. Check that no move passes through a clamp.</li>
+</ol>
+
+<h2>2. Set up the machine</h2>
+
+<ol class="steps">
+  <li>Switch on, release the emergency stop if it is pressed, and reference the axes.</li>
+  <li>Clamp the stock to the T-slot table. Keep clamps outside the tool path.</li>
+  <li>Load the cutters into the tool holders and measure each tool on the tool setter.</li>
+  <li>Set the work zero in X, Y and Z at the same point you used in CAM.</li>
+</ol>
+
+<h2>3. Run</h2>
+
+<ol class="steps">
+  <li>Load the program and compare the preview on the screen with your CAM simulation.</li>
+  <li>Close the door.</li>
+  <li>Turn the feed override down, start the program and watch the first approach. Be ready to stop.</li>
+  <li>If the first cut looks and sounds right, bring the feed back up.</li>
+  <li>Stay at the machine until the program ends.</li>
+</ol>
+
+<h2 class="page-break">4. Finish</h2>
+
+<ol class="steps">
+  <li>Wait for the spindle to stop, then open the door.</li>
+  <li>Remove the part. Break the sharp edges with a file or a deburring tool.</li>
+  <li>Vacuum the chips from the table and the enclosure.</li>
+  <li>Return the cutters and clamps. Report any blunt or broken cutter.</li>
+</ol>
+
+<div class="block">
+<h2>If it goes wrong</h2>
+<table class="grid">
+  <thead><tr><th style="width:32%">Problem</th><th>Likely cause</th></tr></thead>
+  <tbody>
+    <tr><th>Cutter breaks</th><td>Feed too fast, cut too deep, or chips packing in the slot</td></tr>
+    <tr><th>Melted plastic on the cutter</th><td>Spindle too fast for the feed. Feed faster or turn slower</td></tr>
+    <tr><th>Rough or chattering surface</th><td>Part not clamped firmly, or too much cutter sticking out</td></tr>
+    <tr><th>Part is the wrong size</th><td>Work zero or tool length set wrongly. Measure again</td></tr>
+  </tbody>
+</table>
+</div>
+
+</body>
+</html>
