@@ -21,8 +21,8 @@ DRAFT = {
     "he": "טיוטה 0.2 לבדיקה, נובמבר 2026",
 }
 FOOT_LEFT = {
-    "en": "ME Makerspace, Undergraduate Projects Workshop &nbsp;|&nbsp; Open Sun–Thu 08:00–15:00",
-    "he": "ME Makerspace, הסדנא לפרויקטים בלימודי הסמכה &nbsp;|&nbsp; פתוח בימים א׳–ה׳ 08:00–15:00",
+    "en": "ME Makerspace, Undergraduate Projects Workshop &nbsp;|&nbsp; Open Sun–Thu 08:00–15:00, Sun–Tue also 16:00–20:00",
+    "he": "ME Makerspace, הסדנא לפרויקטים בלימודי הסמכה &nbsp;|&nbsp; פתוח א׳–ה׳ <span dir=\"ltr\">08:00–15:00</span>, א׳–ג׳ גם <span dir=\"ltr\">16:00–20:00</span>",
 }
 PAGE = {
     "en": 'Page <span class="pageNumber"></span> of <span class="totalPages"></span>',
