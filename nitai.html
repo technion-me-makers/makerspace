@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nitai Bieber · ME Makerspace</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc61a'/%3E%3Cpath d='M5 10h22v12H17m-5 0H5z' fill='none' stroke='%23141a1c' stroke-width='2.2'/%3E%3Cpath d='M10 10v7m11-7v7' stroke='%23141a1c' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/main.css?v=20261231">
+</head>
+<body class="page">
+
+<header class="nav is-solid" id="nav">
+  <a class="brand" href="./">
+    <svg class="brand__mark" viewBox="0 0 34 18" aria-hidden="true"><path d="M1.5 1.5h31v15H17.5m-6 0h-10z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 1.5v9m15-9v9" stroke="currentColor" stroke-width="3.4"/><path d="M14.5 2.5h4v4h-4z" fill="var(--yellow)" stroke="currentColor" stroke-width="1.2"/></svg>
+    <span class="brand__name">ME Makerspace</span>
+  </a>
+  <span class="nav__spacer"></span>
+  <a class="lang" href="he/nitai.html" lang="he" hreflang="he">עברית</a>
+  <button class="icon-btn" id="theme" type="button" aria-label="Switch between light and dark">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+  </button>
+</header>
+
+<main>
+  <section class="block person person--page">
+    <div class="person__photo">
+      <img src="assets/img/nitai.jpg" alt="Nitai Bieber" onerror="this.parentNode.classList.add('is-empty');this.remove()">
+      <span aria-hidden="true">NB</span>
+    </div>
+    <div class="person__text">
+      <p class="person__role">Makerspace engineer</p>
+      <h1>Nitai Bieber</h1>
+      <p>Nitai graduated from the Faculty of Mechanical Engineering in 2016. He served as an officer and is a graduate of Unit 81, and of the Scola entrepreneurship programme.</p>
+      <p>He brings around 20 years of experience in engineering and project management, mostly in defence and industry.</p>
+      <p>On the personal side: born in 1987, married +1, owner of a CrossFit gym in Tirat Carmel, and holder of a current squat record of 140 kg.</p>
+      <p class="person__ask">Not sure which machine fits the job, or how to use it safely? Come by the glass room between the two build tables.</p>
+      <p class="person__mail">Email: <a href="mailto:snitaib@technion.ac.il" dir="ltr">snitaib@technion.ac.il</a></p>
+      <a class="btn btn--quiet" href="./#nitai">Back to the makerspace</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__cols">
+    <div>
+      <p>Undergraduate Projects Workshop<br>Faculty of Mechanical Engineering<br>Technion – Israel Institute of Technology</p>
+      <p class="foot__hours">Open Sunday–Thursday 08:00–15:00<br>Sunday–Tuesday also 16:00–20:00</p>
+      <p class="foot__contact">Contact: <a href="mailto:me-makers@technion.ac.il" dir="ltr">me-makers@technion.ac.il</a></p>
+    </div>
+  </div>
+  <p class="foot__small">© 2026 Faculty of Mechanical Engineering</p>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function dark() { var t = root.getAttribute('data-theme'); return t ? t === 'dark' : mq.matches; }
+  document.getElementById('theme').addEventListener('click', function () { root.setAttribute('data-theme', dark() ? 'light' : 'dark'); });
+})();
+</script>
+</body>
+</html>
