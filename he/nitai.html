@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ניתי ביבר · ME Makerspace</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc61a'/%3E%3Cpath d='M5 10h22v12H17m-5 0H5z' fill='none' stroke='%23141a1c' stroke-width='2.2'/%3E%3Cpath d='M10 10v7m11-7v7' stroke='%23141a1c' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/main.css?v=20261231">
+</head>
+<body class="page">
+
+<header class="nav is-solid" id="nav">
+  <a class="brand" href="./" dir="ltr">
+    <svg class="brand__mark" viewBox="0 0 34 18" aria-hidden="true"><path d="M1.5 1.5h31v15H17.5m-6 0h-10z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 1.5v9m15-9v9" stroke="currentColor" stroke-width="3.4"/><path d="M14.5 2.5h4v4h-4z" fill="var(--yellow)" stroke="currentColor" stroke-width="1.2"/></svg>
+    <span class="brand__name">ME Makerspace</span>
+  </a>
+  <span class="nav__spacer"></span>
+  <a class="lang" href="../nitai.html" lang="en" hreflang="en">English</a>
+  <button class="icon-btn" id="theme" type="button" aria-label="מעבר בין מצב בהיר לכהה">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+  </button>
+</header>
+
+<main>
+  <section class="block person person--page">
+    <div class="person__photo">
+      <img src="../assets/img/nitai.jpg" alt="ניתי ביבר" onerror="this.parentNode.classList.add('is-empty');this.remove()">
+      <span aria-hidden="true">NB</span>
+    </div>
+    <div class="person__text">
+      <p class="person__role">מהנדס המייקרספייס</p>
+      <h1>ניתי ביבר</h1>
+      <p>ניתי סיים את לימודיו בפקולטה להנדסת מכונות בשנת 2016. הוא קצין ובוגר יחידה 81, ובוגר תוכנית Scola ליזמות.</p>
+      <p>יש לו כ־20 שנות ניסיון בהנדסה ובניהול פרויקטים, בעיקר בתעשייה ובמערכת הביטחון.</p>
+      <p>בצד האישי: יליד 1987, נשוי +1, בעלים של מכון קרוספיט בטירת כרמל, ומחזיק בשיא אישי נוכחי של 140 ק״ג בסקוואט.</p>
+      <p class="person__ask">לא בטוחים איזו מכונה מתאימה לעבודה, או איך להפעיל אותה בבטחה? בואו לחדר הזכוכית שבין שני שולחנות הבנייה.</p>
+      <p class="person__mail">אימייל: <a href="mailto:snitaib@technion.ac.il" dir="ltr">snitaib@technion.ac.il</a></p>
+      <a class="btn btn--quiet" href="./#nitai">חזרה למייקרספייס</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__cols">
+    <div>
+      <p>הסדנא לפרויקטים בלימודי הסמכה<br>הפקולטה להנדסת מכונות<br>הטכניון – מכון טכנולוגי לישראל</p>
+      <p class="foot__hours">שעות פתיחה: ימים א׳–ה׳ <span class="t" dir="ltr">08:00–15:00</span><br>ימים א׳–ג׳ גם <span class="t" dir="ltr">16:00–20:00</span></p>
+      <p class="foot__contact">יצירת קשר: <a href="mailto:me-makers@technion.ac.il" dir="ltr">me-makers@technion.ac.il</a></p>
+    </div>
+  </div>
+  <p class="foot__small">© 2026 הפקולטה להנדסת מכונות</p>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function dark() { var t = root.getAttribute('data-theme'); return t ? t === 'dark' : mq.matches; }
+  document.getElementById('theme').addEventListener('click', function () { root.setAttribute('data-theme', dark() ? 'light' : 'dark'); });
+})();
+</script>
+</body>
+</html>
