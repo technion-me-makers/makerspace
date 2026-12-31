@@ -18,7 +18,7 @@
 <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" hreflang="he" href="he/">
 <link rel="alternate" hreflang="en" href="./">
-<link rel="stylesheet" href="assets/css/main.css?v=e7a598f9">
+<link rel="stylesheet" href="assets/css/main.css?v=20261231">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body id="top">
@@ -57,8 +57,9 @@
     <div class="stage__scrim" aria-hidden="true"></div>
 
     <div class="hero" id="hero">
+      <div class="news" id="news" hidden></div>
       <h1>Come build something.</h1>
-      <p class="hero__lede">This is the Technion Undergraduate Projects Workshop at the Faculty of Mechanical Engineering. Four 3D&nbsp;printers, a CNC router, an electronics bench and two long build tables, all in one room. Open 08:00–15:00. Scroll to fly through it.</p>
+      <p class="hero__lede">This is the Technion Undergraduate Projects Workshop at the Faculty of Mechanical Engineering. Four 3D&nbsp;printers, a CNC router, an electronics bench and two long build tables, all in one room. Open Sunday to Thursday 08:00–15:00, and Sunday to Tuesday also 16:00–20:00. Scroll to fly through it.</p>
       <div class="hero__cta">
         <button class="btn btn--go" type="button" data-fly>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z" fill="currentColor"/><path class="i-pause" d="M7 5h4v14H7zm6 0h4v14h-4z" fill="currentColor"/></svg>
@@ -68,6 +69,9 @@
       </div>
     </div>
     <p class="cue" aria-hidden="true"><span></span>Scroll to fly</p>
+
+    <button class="bell" id="bell" type="button" aria-expanded="false" aria-controls="newsPop" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a5.5 5.5 0 0 0-5.5 5.5v3.2c0 .9-.3 1.8-.9 2.5L4.5 16h15l-1.1-1.3c-.6-.7-.9-1.6-.9-2.5V9A5.5 5.5 0 0 0 12 3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.8 19a2.3 2.3 0 0 0 4.4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="bell__n"></span></button>
+    <div class="news news--pop" id="newsPop" role="dialog" aria-label="Updates"></div>
 
     <ol class="stops" id="stops">
 
@@ -414,11 +418,11 @@
      Nitai
      ====================================================================== -->
 <section class="block person" id="nitai">
-  <div class="person__tile" aria-hidden="true"><span>NB</span></div>
+  <div class="person__tile"><img src="assets/img/nitai.jpg" alt="Nitai Bieber" onerror="this.remove()"><span aria-hidden="true">NB</span></div>
   <div class="person__text">
     <h2>Run by Nitai Bieber.</h2>
-    <p>Nitai is the engineer who runs the makerspace. Ask him when you’re not sure which tool fits the job, or how to use a machine safely.</p>
-    <a class="btn btn--quiet" href="nitai.html" data-soon="Nitai’s page is next on the build list.">Meet Nitai</a>
+    <p>Nitai is the engineer who runs the makerspace. Ask him when you’re not sure which tool fits the job, or how to use a machine safely. Email him at <a href="mailto:snitaib@technion.ac.il" dir="ltr">snitaib@technion.ac.il</a>.</p>
+    <a class="btn btn--quiet" href="nitai.html">Meet Nitai</a>
   </div>
 </section>
 
@@ -429,7 +433,8 @@
   <div class="foot__cols">
     <div>
       <p>Undergraduate Projects Workshop<br>Faculty of Mechanical Engineering<br>Technion – Israel Institute of Technology</p>
-      <p class="foot__hours">Open 08:00–15:00</p>
+      <p class="foot__hours">Open Sunday–Thursday 08:00–15:00<br>Sunday–Tuesday also 16:00–20:00</p>
+      <p class="foot__contact">Contact: <a href="mailto:me-makers@technion.ac.il" dir="ltr">me-makers@technion.ac.il</a></p>
       <p class="he" lang="he" dir="rtl">הסדנא לפרויקטים בלימודי הסמכה</p>
     </div>
     <nav aria-label="Footer">
@@ -455,7 +460,8 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="assets/vendor/three.min.js"></script>
-<script src="assets/js/room.js?v=e7a598f9"></script>
-<script src="assets/js/main.js?v=e7a598f9"></script>
+<script src="assets/js/room.js?v=20261231"></script>
+<script src="assets/js/main.js?v=20261231"></script>
+<script src="assets/js/updates.js?v=20261231"></script>
 </body>
 </html>
