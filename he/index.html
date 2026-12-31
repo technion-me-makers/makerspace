@@ -18,7 +18,7 @@
 <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" hreflang="en" href="../">
 <link rel="alternate" hreflang="he" href="./">
-<link rel="stylesheet" href="../assets/css/main.css?v=e7a598f9">
+<link rel="stylesheet" href="../assets/css/main.css?v=20261231">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body id="top">
@@ -34,7 +34,7 @@
     <a href="#room">החדר</a>
     <a href="#machines">מכונות ובטיחות</a>
     <a href="#workshops">סדנאות</a>
-    <a href="#nitai">ניתאי</a>
+    <a href="#nitai">ניתי</a>
   </nav>
   <a class="lang" href="../" lang="en" hreflang="en">English</a>
   <button class="icon-btn" id="theme" type="button" aria-label="מעבר בין מצב בהיר לכהה">
@@ -57,8 +57,9 @@
     <div class="stage__scrim" aria-hidden="true"></div>
 
     <div class="hero" id="hero">
+      <div class="news" id="news" hidden></div>
       <h1>בואו לבנות משהו.</h1>
-      <p class="hero__lede">זוהי הסדנא לפרויקטים בלימודי הסמכה של הפקולטה להנדסת מכונות בטכניון. ארבע מדפסות תלת־ממד, כרסומת CNC, שולחן אלקטרוניקה ושני שולחנות בנייה ארוכים, הכול בחדר אחד. פתוח 08:00–15:00. גללו כדי לטוס בו.</p>
+      <p class="hero__lede">זוהי הסדנא לפרויקטים בלימודי הסמכה של הפקולטה להנדסת מכונות בטכניון. ארבע מדפסות תלת־ממד, כרסומת CNC, שולחן אלקטרוניקה ושני שולחנות בנייה ארוכים, הכול בחדר אחד. פתוח בימים א׳–ה׳ <span class="t" dir="ltr">08:00–15:00</span>, ובימים א׳–ג׳ גם <span class="t" dir="ltr">16:00–20:00</span>. גללו כדי לטוס בו.</p>
       <div class="hero__cta">
         <button class="btn btn--go" type="button" data-fly>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z" fill="currentColor"/><path class="i-pause" d="M7 5h4v14H7zm6 0h4v14h-4z" fill="currentColor"/></svg>
@@ -68,6 +69,9 @@
       </div>
     </div>
     <p class="cue" aria-hidden="true"><span></span>גללו כדי לטוס</p>
+
+    <button class="bell" id="bell" type="button" aria-expanded="false" aria-controls="newsPop" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a5.5 5.5 0 0 0-5.5 5.5v3.2c0 .9-.3 1.8-.9 2.5L4.5 16h15l-1.1-1.3c-.6-.7-.9-1.6-.9-2.5V9A5.5 5.5 0 0 0 12 3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.8 19a2.3 2.3 0 0 0 4.4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="bell__n"></span></button>
+    <div class="news news--pop" id="newsPop" role="dialog" aria-label="עדכונים"></div>
 
     <ol class="stops" id="stops">
 
@@ -414,11 +418,11 @@
      Nitai
      ====================================================================== -->
 <section class="block person" id="nitai">
-  <div class="person__tile" aria-hidden="true"><span>NB</span></div>
+  <div class="person__tile"><img src="../assets/img/nitai.jpg" alt="ניתי ביבר" onerror="this.remove()"><span aria-hidden="true">NB</span></div>
   <div class="person__text">
     <h2>בניהולו של ניתי ביבר.</h2>
-    <p>ניתי הוא המהנדס שמנהל את המייקרספייס. פנו אליו כשאתם לא בטוחים איזה כלי מתאים לעבודה, או איך להפעיל מכונה בבטחה.</p>
-    <a class="btn btn--quiet" href="nitai.html" data-soon="העמוד של ניתי הוא הבא בתור לבנייה.">הכירו את ניתי</a>
+    <p>ניתי הוא המהנדס שמנהל את המייקרספייס. פנו אליו כשאתם לא בטוחים איזה כלי מתאים לעבודה, או איך להפעיל מכונה בבטחה. אפשר גם לכתוב לו: <a href="mailto:snitaib@technion.ac.il" dir="ltr">snitaib@technion.ac.il</a>.</p>
+    <a class="btn btn--quiet" href="nitai.html">הכירו את ניתי</a>
   </div>
 </section>
 
@@ -429,14 +433,15 @@
   <div class="foot__cols">
     <div>
       <p>הסדנא לפרויקטים בלימודי הסמכה<br>הפקולטה להנדסת מכונות<br>הטכניון – מכון טכנולוגי לישראל</p>
-      <p class="foot__hours">שעות פתיחה 08:00–15:00</p>
+      <p class="foot__hours">שעות פתיחה: ימים א׳–ה׳ <span class="t" dir="ltr">08:00–15:00</span><br>ימים א׳–ג׳ גם <span class="t" dir="ltr">16:00–20:00</span></p>
+      <p class="foot__contact">יצירת קשר: <a href="mailto:me-makers@technion.ac.il" dir="ltr">me-makers@technion.ac.il</a></p>
       <p class="he" lang="en" dir="ltr">Undergraduate Projects Workshop</p>
     </div>
     <nav aria-label="תחתית העמוד">
       <a href="#room">החדר</a>
       <a href="#machines">מכונות ובטיחות</a>
       <a href="#workshops">סדנאות</a>
-      <a href="#nitai">ניתאי</a>
+      <a href="#nitai">ניתי</a>
     </nav>
   </div>
   <p class="foot__small">© 2026 הפקולטה להנדסת מכונות</p>
@@ -455,7 +460,8 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="../assets/vendor/three.min.js"></script>
-<script src="../assets/js/room.js?v=e7a598f9"></script>
-<script src="../assets/js/main.js?v=e7a598f9"></script>
+<script src="../assets/js/room.js?v=20261231"></script>
+<script src="../assets/js/main.js?v=20261231"></script>
+<script src="../assets/js/updates.js?v=20261231"></script>
 </body>
 </html>
